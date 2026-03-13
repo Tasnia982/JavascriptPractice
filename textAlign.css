@@ -1,0 +1,21 @@
+h2{
+    text-align: center;
+    text-decoration: underline;
+    text-decoration:line-through;
+}
+#first{
+    text-align: justify;
+    font-weight: 300;
+}
+#second{
+    text-align: end;
+    font-weight: bolder;
+}
+#three{
+    text-align: start;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 29px;
+    text-transform: capitalize;
+
+}
